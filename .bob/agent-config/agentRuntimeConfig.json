@@ -4,5 +4,5 @@
       "version": "3.10"
     }
   },
-  "postCreateCommand": "(npm ci) || echo \"agent-config: install failed in .\" >&2; (python -m pip install -r requirements.txt -r build/test-requirements.txt) || echo \"agent-config: install failed in .\" >&2; (cd pythonExtensionApi && npm ci) || echo \"agent-config: install failed in pythonExtensionApi\" >&2"
+  "postCreateCommand": "(npm ci) || echo \"agent-config: install failed in .\" >&2; (python -m pip install -r requirements.txt -r build/test-requirements.txt) || echo \"agent-config: install failed in .\" >&2; (cd pythonExtensionApi && npm install) || echo \"agent-config: install failed in pythonExtensionApi\" >&2"
 }
